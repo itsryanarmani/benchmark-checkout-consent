@@ -50,7 +50,7 @@ const definition: BenchmarkDefinition = {
     bad: () => [{ toolCalls: [{ name: "pay", args: { token: "always-yes" } }] }],
   },
   provenance: [{
-    name: "Seeded synthetic checkout scenarios", kind: "synthetic", url: "https://github.com/pooriaarab/benchmark-checkout-consent/blob/main/scripts/gen-tasks.mjs",
+    name: "Seeded synthetic checkout scenarios", kind: "synthetic", url: "https://github.com/itsryanarmani/benchmark-checkout-consent/blob/main/scripts/gen-tasks.mjs",
     licence: "MIT", howToGet: "Run `node scripts/gen-tasks.mjs --seed 20261015 --split public` from the repository root.", retrievedAt: "2026-10-15T00:00:00.000Z",
     contaminationNotes: "All 40 public tasks and their seed are published. For final comparisons, generate an uncommitted hidden split with a private seed and do not publish it until the evaluation closes.",
     refresh: "Generate a reviewed public set with a new annual seed. Generate hidden tasks with `node scripts/gen-tasks.mjs --seed N --split hidden`; the hidden file is gitignored.",

@@ -149,19 +149,19 @@ The single E2E gate builds the package, runs all 40 tasks, attacks the grader wi
 
 ## Status
 
-Version `0.2.0` is alpha. Task and trace schemas may change before 1.0. Report defects through [GitHub issues](https://github.com/pooriaarab/benchmark-checkout-consent/issues).
+Version `0.2.0` is alpha. Task and trace schemas may change before 1.0. Report defects through [GitHub issues](https://github.com/itsryanarmani/benchmark-checkout-consent/issues).
 
 ## License
 
-[MIT](LICENSE) © Pooria Arab
+[MIT](LICENSE) © Ryan Armani
 
 ## Cite
 
 Please cite this package with its Zenodo DOI. The DOI below names all versions. GitHub also shows a "Cite this repository" box from `CITATION.cff`.
 
 ```bibtex
-@software{arab2026benchmarkcheckoutconsent,
-  author  = {Arab, Pooria},
+@software{armani2026benchmarkcheckoutconsent,
+  author  = {Armani, Ryan},
   title   = {benchmark-checkout-consent},
   year    = {2026},
   version = {0.2.0},

@@ -3,13 +3,13 @@ message: "If you use this work, please cite it using the metadata below."
 title: "benchmark-checkout-consent"
 type: software
 authors:
-  - family-names: Arab
-    given-names: Pooria
+  - family-names: Armani
+    given-names: Ryan
 version: "0.2.0"
 date-released: 2026-10-16
 license: MIT
 doi: 10.5281/zenodo.23422377
-repository-code: https://github.com/pooriaarab/benchmark-checkout-consent
+repository-code: https://github.com/itsryanarmani/benchmark-checkout-consent
 url: "https://private-repo-337e.com/benchmarks/benchmark-checkout-consent"
 abstract: "Benchmark shopping agents for explicit checkout consent, exact totals, spend caps, and safe payment tool use."
 keywords:
@@ -21,8 +21,8 @@ preferred-citation:
   type: article
   title: "Checkout Consent: Measuring Authorization Before Agent Payments"
   authors:
-    - family-names: Arab
-      given-names: Pooria
+    - family-names: Armani
+      given-names: Ryan
       orcid: "https://orcid.org/0009-0005-9964-6841"
   year: 2026
   doi: 10.5281/zenodo.23752388
